@@ -32,7 +32,7 @@ The central array has 25 nominal sites at 200 m spacing. At each window, a plane
 
 The [source directory](src/) preserves research scripts for inspection. Some scripts write output tables. Run them in a disposable copy. The NumPy/pandas/SciPy analysis also uses pyproj for geospatial work. Figure generation uses ReportLab, Pillow, Poppler and local fonts.
 
-The public release excludes raw satellite crops, radar grids, external model meshes and full nodal fields. The original image matching and SSA rerun require those prepared arrays. Source references describe the parent products. This release supports checking the derived results from the published points.
+[Case 308500/7](case-308500-7/) additionally contains 14 Sentinel-2 B08 crops and a prepared finite-element section. Its separate runner repeats image matching and the SSA solve on one fixed geometry, then compares the estimates with the archived optical measurements, model points and case 7 nodal field. Radar grids and the other three model sections remain outside that package.
 
 ## Model and interpretation
 

@@ -2,6 +2,15 @@
 
 **When ice speeds up, how much does it spread apart?** This study follows a fixed 800 m × 800 m patch of Helheim Glacier in southeast Greenland during a net centreline retreat of 2.35 km between 9 and 24 July 2026.
 
+**[Reproduce case 308500/7](case-308500-7/)** · [Input data, parameters and paired velocities](https://helheim.omicachow.com/research/308500-7) · [Download ZIP](https://helheim.omicachow.com/research/helheim-308500-7.zip)
+
+Run the image tracking and finite-element solve with Python 3.12. From the repository root in a fresh environment:
+
+```sh
+python -m pip install -r case-308500-7/requirements.txt
+python case-308500-7/run.py
+```
+
 [English brief · 2 pages](reports/helheim-rotation-en.pdf) · [中文研究报告 · 8 页](reports/helheim-rotation-zh.pdf) · [中文研究进展与复习提要 · 8 页](reports/helheim-study-notes-zh.pdf) · [Data and methods](METHODS.md)
 
 ![Clockwise rotation and horizontal divergence over six ten-day windows on two Sentinel-2 tracks](figures/fig1.png)
